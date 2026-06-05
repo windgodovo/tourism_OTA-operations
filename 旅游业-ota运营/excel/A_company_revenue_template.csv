@@ -1,0 +1,6 @@
+week,city,hotel_id,room_type,channel,adr,impressions,clicks,bookings,cancelled_bookings,room_nights,available_room_nights,room_revenue,channel_commission,marketing_subsidy,variable_cost,complaints
+2026-W18,Hangzhou,H001,Deluxe,OTA_A,1200,120000,6800,510,42,780,1200,936000,93600,28000,230000,12
+2026-W18,Hangzhou,H001,Standard,OTA_B,900,98000,5200,390,35,620,1100,558000,66960,18000,168000,10
+2026-W18,Suzhou,H017,Deluxe,Direct,1300,76000,4100,345,20,510,980,663000,0,9000,175000,6
+2026-W19,Hangzhou,H001,Deluxe,OTA_A,1230,126000,7100,545,40,820,1200,1008600,100860,26000,241000,11
+2026-W19,Suzhou,H017,Standard,OTA_B,970,93000,5000,372,31,590,1050,572300,68676,17000,161000,9
